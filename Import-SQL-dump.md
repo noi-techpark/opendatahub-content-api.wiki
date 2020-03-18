@@ -1,6 +1,6 @@
 # Import via `psql`
 
-* Create a database named `tourism` with the following command in `psql`:
+* Create a database named `tourism` with the following command in `psql`:    
   `CREATE DATABASE tourism WITH ENCODING = 'UTF8';`
 
 * Enable database extensions:
@@ -9,5 +9,5 @@
   * `CREATE EXTENSION earthdistance;`
 
 * Import SQL dump with the following command:
-  Quit psql (\q) and run the following from the console
+  Quit psql (\q) and run the following from the console    
   `psql -U postgres -d tourism -1 -f dump-tourism-XYZ.sql`
