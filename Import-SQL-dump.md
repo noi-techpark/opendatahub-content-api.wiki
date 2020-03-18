@@ -3,7 +3,7 @@
 * Create a database named `tourism` with the following command in `psql`:    
   `CREATE DATABASE tourism WITH ENCODING = 'UTF8';`
 
-* Uncomment an eventual `CREATE SCHEMA public` from the SQL dump file!
+* Comment out an eventual `CREATE SCHEMA public` from the SQL dump file!
 
 * Enable database extensions:
   * Connect to database via `\c tourism`
