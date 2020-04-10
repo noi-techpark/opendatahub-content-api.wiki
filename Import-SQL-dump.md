@@ -7,9 +7,10 @@
   * Connect to database via `\c tourism`
   * `CREATE EXTENSION cube;`
   * `CREATE EXTENSION earthdistance;`
+  * `CREATE EXTENSION pg_trgm;`
 
 * Import SQL dump with the following command:
   Quit psql (`\q`) and run the following from the console:    
-  `psql -U postgres -d tourism -1 -f dump-tourism-XYZ.sql`
+  `psql -U postgres -d tourism -f dump-tourism-XYZ.sql`
 
   *Ignore all errors!*
