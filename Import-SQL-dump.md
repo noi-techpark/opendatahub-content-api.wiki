@@ -1,4 +1,4 @@
-# Import via `psql`
+## Import via `psql`
 
 * Create a database named `tourism` with the following command in `psql`:    
   `CREATE DATABASE tourism WITH ENCODING = 'UTF8';`
@@ -18,3 +18,9 @@
   `pg_restore -U postgres -F c -d tourism -f dump-tourism-XYZ.sql`
 
   *Ignore all errors!*
+
+## Import via `pg_restore`
+
+Execute the following command
+
+`pg_restore -U postgres -h localhost -d tourism -c .\dump-tourism-202004152231-testdb.sql`
