@@ -13,10 +13,6 @@
   Quit psql (`\q`) and run the following from the console:    
   `psql -U postgres -d tourism -f dump-tourism-XYZ.sql`
 
-* Custom SQL Dump: Import custopm SQL dump with the following command:
-  Quit psql (`\q`) and run the following from the console:    
-  `pg_restore -U postgres -F c -d tourism -f dump-tourism-XYZ.sql`
-
   *Ignore all errors!*
 
 ## Import via `pg_restore`
