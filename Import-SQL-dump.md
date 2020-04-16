@@ -9,8 +9,12 @@
   * `CREATE EXTENSION earthdistance;`
   * `CREATE EXTENSION pg_trgm;`
 
-* Import SQL dump with the following command:
+* Plain SQL Dump: Import SQL dump with the following command:
   Quit psql (`\q`) and run the following from the console:    
   `psql -U postgres -d tourism -f dump-tourism-XYZ.sql`
+
+* Custom SQL Dump: Import custopm SQL dump with the following command:
+  Quit psql (`\q`) and run the following from the console:    
+  `pg_restore -U postgres -F c -d tourism -f dump-tourism-XYZ.sql`
 
   *Ignore all errors!*
