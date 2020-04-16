@@ -21,6 +21,9 @@
 
 ## Import via `pg_restore`
 
-Execute the following command
+If you have a custom format export you can use pg_restore to import the db.    
+The following command works if you have an existing database `tourism`:
 
-`pg_restore -U postgres -h localhost -d tourism -c .\dump-tourism-202004152231-testdb.sql`
+`pg_restore -U postgres -h localhost -d tourism -c .\dump-tourism-XYZ.sql`
+
+*Ignore all errors!*
