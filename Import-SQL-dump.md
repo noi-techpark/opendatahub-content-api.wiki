@@ -51,6 +51,13 @@ CREATE OR REPLACE FUNCTION public.extract_tags(jsonarray jsonb)
  IMMUTABLE STRICT
 AS $function$ begin return (select array(select concat(x.tags->> 'Source', '.', x.tags->> 'Id') from (select jsonb_path_query(jsonarray, '$[*]') tags) x) x); end; $function$
 ;
+
+CREATE OR REPLACE FUNCTION public.text2ts(text)
+ RETURNS timestamp without time zone
+ LANGUAGE sql
+ IMMUTABLE
+AS $function$SELECT CASE WHEN $1 ~'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(?:Z|\+\d{2}:\d{2})?$' THEN CAST($1 AS timestamp without time zone) END$function$
+;
 ```
 
 
