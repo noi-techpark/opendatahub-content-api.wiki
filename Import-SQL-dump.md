@@ -20,8 +20,7 @@
 If you have a custom format export you can use pg_restore to import the db.    
 The following command works if you have an existing database `tourism`:
 
---------------------
-NEW: You need the following custom functions before restoring the backup:
+*NEW:* You need the following custom functions before restoring the backup:
 
 ```sql
 CREATE OR REPLACE FUNCTION public.json_array_to_pg_array(jsonarray jsonb)
