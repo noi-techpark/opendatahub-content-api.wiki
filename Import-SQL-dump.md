@@ -59,9 +59,6 @@ AS $function$SELECT CASE WHEN $1 ~'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(
 ;
 ```
 
-
---------------------
-
 `pg_restore -U postgres -h localhost -d tourism -c .\dump-tourism-XYZ`
 
 *Ignore all errors!*
